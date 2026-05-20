@@ -10,7 +10,7 @@ Construir una API completa con autenticación JWT y los endpoints listos para se
 python -m venv venv
 
 # Windows
-venv\Scripts\activate
+venv/Scripts/activate
 # Mac/Linux
 source venv/bin/activate
 
